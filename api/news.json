@@ -1,6 +1,203 @@
 {
   "items": [
     {
+      "id": "c5b9e408-9a39-48e5-bdfc-01c0836fd2e1",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "domain": "github.com",
+      "published_at": "2026-12-09T03:30:24Z",
+      "category": "open-source",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50818064\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "open-source",
+        "open-source"
+      ]
+    },
+    {
+      "id": "5a5c9d65-62f8-4e70-b9ad-ec66d6013d63",
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "domain": "twitter.com",
+      "published_at": "2026-12-05T07:26:42Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50771154\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "9ada21da-d3cd-4e7f-a934-845a1bc9829b",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "domain": "web.eecs.umich.edu",
+      "published_at": "2026-12-08T19:57:30Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50813672\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "9fbd127c-7ef5-4d6a-ad64-80638016ffc4",
+      "title": "Lapis Lazuli Found in Japan for First Time in Niigata",
+      "url": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/",
+      "domain": "japan-forward.com",
+      "published_at": "2026-12-06T09:43:25Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50782476\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "34f8bd51-6e4f-4f66-928e-a96b71770a90",
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "domain": "blog.klabbet.com",
+      "published_at": "2026-12-08T11:43:29Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50806994\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "96b93b3c-22e4-4104-bca6-c7eb7e9f3a42",
+      "title": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "domain": "news.ycombinator.com",
+      "published_at": "2026-12-08T14:25:02Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50808749\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "bea5f04c-91ff-4976-834b-0be51113c729",
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "domain": "developers.cloudflare.com",
+      "published_at": "2026-12-08T20:39:37Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50814250\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "ab489267-35d7-4577-a1d2-0d907236e968",
+      "title": "The Impossible Dance: Proving Saari's four-body conjecture after 56 years",
+      "url": "https://saariproject.web.illinois.edu/",
+      "domain": "saariproject.web.illinois.edu",
+      "published_at": "2026-12-06T03:08:48Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50780499\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "8dc4cadd-917f-4cae-bb7f-9da6442cfc44",
+      "title": "After the Lead Detonation in Iowa",
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "domain": "science.org",
+      "published_at": "2026-12-08T20:58:32Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50814491\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "b135d1bd-48af-4e95-81f3-5194e1cf149a",
+      "title": "GameStop exits its entire Bitcoin position at below purchase price",
+      "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "domain": "coindesk.com",
+      "published_at": "2026-12-09T00:32:14Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50816784\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "37e25fac-540d-474b-b26c-fc60b60ddf48",
+      "title": "The War Thunder Forum Closure",
+      "url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
+      "domain": "forum.warthunder.com",
+      "published_at": "2026-12-07T21:11:10Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50800730\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "c0f7b7e5-a88c-46a5-a330-6b396b2e908f",
+      "title": "Apple launches iPhone which can be restricted remotely for missed payments",
+      "url": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/",
+      "domain": "9to5mac.com",
+      "published_at": "2026-12-09T03:39:24Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50818115\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "a421c421-8a31-4d82-b97d-e19e56d31d23",
+      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+      "url": "https://daemonless.io/",
+      "domain": "daemonless.io",
+      "published_at": "2026-12-09T04:05:02Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50818260\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "7e816549-e9e7-48d7-9d4f-8d7db24bbd5d",
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "domain": "twitter.com",
+      "published_at": "2026-12-08T18:25:27Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50812260\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
       "id": "268e2b04-6bf3-43ee-891b-c993ef9c900f",
       "title": "Nano Banana 3",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
@@ -1929,207 +2126,8 @@
       "tags": [
         "llm"
       ]
-    },
-    {
-      "id": "13163a17-f1da-4839-acdf-0a73bff60556",
-      "title": "Show HN: Bebox – back end in a box, inside a single process",
-      "url": "https://bebox.run",
-      "domain": "bebox.run",
-      "published_at": "2026-12-06T02:25:51Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50780266\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "140a00a4-b62e-46fd-b296-fa8bf5ab537f",
-      "title": "Secret Elliptic Curveballs",
-      "url": "https://www.netmeister.org/blog/curveballs.html",
-      "domain": "netmeister.org",
-      "published_at": "2026-12-05T23:29:00Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50779126\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "e5d1be3a-3899-4c83-9b02-12b8d635e3f2",
-      "title": "RSS Still Works",
-      "url": "https://toolbox.rss.here.now/",
-      "domain": "toolbox.rss.here.now",
-      "published_at": "2026-12-05T21:37:19Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50778105\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "e4bd8dfd-93b4-4aaa-bb1c-8f62e3b79d8a",
-      "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
-      "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
-      "domain": "nsf.gov",
-      "published_at": "2026-12-06T02:29:31Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50780292\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "d322172a-8f69-4e23-af01-b8643add25ee",
-      "title": "“I know better than you”: Evaluating silent instruction overrides",
-      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-      "domain": "roboticscenter.ai",
-      "published_at": "2026-12-05T22:28:18Z",
-      "category": "robotics",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50778581\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "robotics",
-        "robotics"
-      ]
-    },
-    {
-      "id": "cc7f8e8b-c437-49d1-9864-0b044b1b8470",
-      "title": "Royal Society Publishing Photography Competition Finalists 2026",
-      "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
-      "domain": "royalsociety.org",
-      "published_at": "2026-12-05T21:37:08Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50778103\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "77aae20e-d945-491c-a6c6-71407e1d72c8",
-      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-      "url": "https://ghollbeck.github.io/claude-coke-blog/",
-      "domain": "ghollbeck.github.io",
-      "published_at": "2026-12-06T00:06:27Z",
-      "category": "open-source",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50779417\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "agents",
-        "open-source",
-        "open-source"
-      ]
-    },
-    {
-      "id": "683846f1-11f5-49cc-baeb-099bed967b36",
-      "title": "Proof-oriented programming in Verus vs. Lean",
-      "url": "https://willcrichton.net/notes/verus-lean-bitset/",
-      "domain": "willcrichton.net",
-      "published_at": "2026-12-03T09:42:09Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50743213\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "f835407c-a224-48ff-a088-00884d245df5",
-      "title": "Implementing 128-bit atomics in Cranelift",
-      "url": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
-      "domain": "trifectatech.org",
-      "published_at": "2026-12-02T20:22:47Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50735473\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "a209a055-d947-4db5-aff0-ff0155f3bbb4",
-      "title": "Celestial Navigation",
-      "url": "https://calebkruse.com/10-projects/sextant/",
-      "domain": "calebkruse.com",
-      "published_at": "2026-12-01T23:39:10Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50722754\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "55b54b94-93ed-4882-9e4f-79005ed5bfae",
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-      "domain": "latinamericanpost.com",
-      "published_at": "2026-12-05T21:20:56Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors. Discovered from TrendingAgent.",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "65816e12-1f78-4d1c-81ac-262d1da3bc8c",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "domain": "anthropic.com",
-      "published_at": "2026-12-05T17:22:31Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50775641\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "830d139f-dec3-4da1-a6d4-0e6d1de423ce",
-      "title": "Anthropic is not living up to its ideals",
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "domain": "lesswrong.com",
-      "published_at": "2026-12-05T20:43:01Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50777628\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "965e4865-3088-4f53-9fe7-9aded5152f9c",
-      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "url": "https://dreamstation.systems/personal/dkimdebian.html",
-      "domain": "dreamstation.systems",
-      "published_at": "2026-12-05T19:12:56Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50776787\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
     }
   ],
-  "last_updated": "2026-12-08T20:59:35.576120264Z",
+  "last_updated": "2026-12-09T05:19:29.221105024Z",
   "total_count": 150
 }
