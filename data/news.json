@@ -1,6 +1,230 @@
 {
   "items": [
     {
+      "id": "559088cb-381b-4f14-b3ab-ac73c419655e",
+      "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "domain": "nvd.nist.gov",
+      "published_at": "2026-12-17T20:44:55Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50942394\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "447ac340-6ce8-421a-91fe-1ca1e7308995",
+      "title": "Google Search now forcing login after 30 results",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "domain": "seroundtable.com",
+      "published_at": "2026-12-17T00:17:40Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50928360\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "7eaa5fa3-ca21-46ac-bb4e-2b571dacb3e6",
+      "title": "AI companies said the quiet part out loud",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "domain": "coryalthoff.com",
+      "published_at": "2026-12-17T21:33:07Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50943084\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "554ad502-1284-454a-9e3b-de2543daf21a",
+      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "url": "https://www.workatastartup.com/jobs/131519",
+      "domain": "workatastartup.com",
+      "published_at": "2026-12-17T21:00:10Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50942629\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "307ab218-5c62-446e-bf7f-f9869923000a",
+      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+      "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+      "domain": "mpic.de",
+      "published_at": "2026-12-16T23:36:45Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50927911\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "51fda3d9-5490-46b1-af5d-eb5da95eb08a",
+      "title": "Internet Friends",
+      "url": "https://xkcd.com/3338/",
+      "domain": "xkcd.com",
+      "published_at": "2026-12-16T18:53:47Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50924121\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "4f9c2b97-54c7-4f88-977a-d7f7923d8a07",
+      "title": "Mojo v1.3.0",
+      "url": "https://mojolang.org/releases/v1.3.0/",
+      "domain": "mojolang.org",
+      "published_at": "2026-12-17T19:02:31Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50940786\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "615e490b-b720-4849-8b48-afdaa183f16b",
+      "title": "BX3D Engine for NES",
+      "url": "https://www.bxfoundry.com/bx3d/",
+      "domain": "bxfoundry.com",
+      "published_at": "2026-12-17T14:05:39Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50935913\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "b063cc96-fd96-43d6-b198-4e262d94449c",
+      "title": "Unshredding the Epstein Files",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "domain": "thijs.net",
+      "published_at": "2026-12-17T04:44:07Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50930817\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "1c3ff4ba-e7a6-4065-b811-68061ffad7ec",
+      "title": "UK House of Lords to be replaced with elected Senate",
+      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+      "domain": "bbc.co.uk",
+      "published_at": "2026-12-17T12:12:01Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50934614\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "451e2d57-b0ca-45ad-8f99-37c2b6ce8e5e",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "domain": "blog.magnolia-ca.eu",
+      "published_at": "2026-12-17T20:30:57Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50942178\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "21c39dbf-23a2-4b03-8dff-13324fbb78cc",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "url": "https://whiteboard.build/",
+      "domain": "whiteboard.build",
+      "published_at": "2026-12-17T19:35:30Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50941287\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "eed50d95-b6b4-4acc-a8e2-4993bb1881b1",
+      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+      "url": "https://openii.gs/",
+      "domain": "openii.gs",
+      "published_at": "2026-12-17T14:31:16Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50936289\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "16624ac1-59b8-4285-9d32-9bbcc78d3ef1",
+      "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=\u003e2]",
+      "url": "https://hexagonmath.org/2612.03048v1",
+      "domain": "hexagonmath.org",
+      "published_at": "2026-12-16T21:53:18Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50926759\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "051a5017-7d86-442c-a647-7317c138e1b2",
+      "title": "Reflections on xkcd's “Internet Friends”",
+      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "domain": "standingpad.org",
+      "published_at": "2026-12-17T05:55:27Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "Related: \u003ci\u003eInternet Friends\u003c/i\u003e - \u003ca href=\"https:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?id=50924121\"\u003ehttps:\u0026#x2F;\u0026#x2F;news.ycombinator.com\u0026#x2F;item?id=50924121\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "1c345f9e-87ae-41fe-8e53-99afff50e8c7",
+      "title": "Sergey Brin's remaking of Google",
+      "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
+      "domain": "ft.com",
+      "published_at": "2026-12-17T09:30:01Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;2jPQK\" rel=\"nofollow\"\u003ehttps:\u0026#x2F;\u0026#x2F;archive.ph\u0026#x2F;2jPQK\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
       "id": "c2917145-e6a7-4547-b0ae-b3d1a1ca895a",
       "title": "Bill C-22's passage is a generational mistake",
       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
@@ -1897,238 +2121,8 @@
       "tags": [
         "llm"
       ]
-    },
-    {
-      "id": "8e50e389-b3de-4c0f-b000-96c5b963d242",
-      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-      "domain": "lighthousereports.com",
-      "published_at": "2026-12-14T17:30:31Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50893491\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "4004e571-1abb-44eb-afec-8e38d5189808",
-      "title": "Service Degradation on Microsoft 365",
-      "url": "https://status.cloud.microsoft/#2026-12-14",
-      "domain": "status.cloud.microsoft",
-      "published_at": "2026-12-14T15:21:29Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50891222\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "b5c8be81-cfea-48d6-ad56-7200da41dd6f",
-      "title": "Simulating iOS and Android",
-      "url": "https://peachsim.com/why",
-      "domain": "peachsim.com",
-      "published_at": "2026-12-14T18:45:56Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50894740\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "05380485-8dce-4c0f-a706-5c341e947ca5",
-      "title": "Ant Colony Simulation",
-      "url": "https://antcolonysimulation.com/",
-      "domain": "antcolonysimulation.com",
-      "published_at": "2026-12-14T20:04:48Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50896194\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "5453fa10-9593-4650-893c-4281caf7ab64",
-      "title": "HashiCorp HCP Terraform is still down after the weekend",
-      "url": "https://status.hashicorp.com",
-      "domain": "status.hashicorp.com",
-      "published_at": "2026-12-14T12:58:59Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50889233\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "db8a15a6-b4db-4218-9392-3e4799892f42",
-      "title": "Show HN: SVG that boots Linux",
-      "url": "https://svglinux.pages.dev",
-      "domain": "svglinux.pages.dev",
-      "published_at": "2026-12-14T20:42:31Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50896787\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "e53b38c2-947f-4f91-8fe4-6e74eb51ae5f",
-      "title": "I got hacked and now treat local security with more care",
-      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-      "domain": "mrlokans.work",
-      "published_at": "2026-12-14T19:14:50Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50895210\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "a03617bb-78bf-4f87-9afa-f251fb94bc31",
-      "title": "Show HN: Grad – open-source post-training stack for developers",
-      "url": "https://github.com/gradiated/grad",
-      "domain": "github.com",
-      "published_at": "2026-12-14T17:25:06Z",
-      "category": "open-source",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50893397\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "open-source",
-        "open-source"
-      ]
-    },
-    {
-      "id": "b701deb3-8c9b-46bc-80fc-5d70c4e62c19",
-      "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
-      "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
-      "domain": "news.med.miami.edu",
-      "published_at": "2026-12-14T16:45:03Z",
-      "category": "agents",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50892628\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "agents",
-        "agents"
-      ]
-    },
-    {
-      "id": "83a315dd-1ceb-4987-b9f9-83f2363fd643",
-      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-      "domain": "github.com",
-      "published_at": "2026-12-14T10:40:24Z",
-      "category": "open-source",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50888073\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "open-source",
-        "open-source"
-      ]
-    },
-    {
-      "id": "be32904a-711b-46fb-b2ea-ee819b3024d1",
-      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-      "url": "https://agentjam.com",
-      "domain": "agentjam.com",
-      "published_at": "2026-12-14T15:50:47Z",
-      "category": "agents",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50891739\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "agents",
-        "agents"
-      ]
-    },
-    {
-      "id": "f789862c-423f-469d-bd0c-657007925c97",
-      "title": "Generating Images Without Neural Networks: A Probabilistic Approach",
-      "url": "https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69",
-      "domain": "medium.com",
-      "published_at": "2026-12-11T17:14:25Z",
-      "category": "vision",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50855993\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "vision",
-        "vision"
-      ]
-    },
-    {
-      "id": "320927f8-39c4-4415-aa99-479dc066acd4",
-      "title": "GPUI Kit 1.0",
-      "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
-      "domain": "github.com",
-      "published_at": "2026-12-14T14:04:36Z",
-      "category": "open-source",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50890140\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "open-source",
-        "open-source"
-      ]
-    },
-    {
-      "id": "faa9131f-a8d4-4db7-9e23-eeedd8ce7fda",
-      "title": "An offline computer fed through a webcam data diode",
-      "url": "https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html",
-      "domain": "dataswamp.org",
-      "published_at": "2026-12-12T18:08:10Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50867840\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "b402ae16-baaf-42a1-8674-61b417c87a03",
-      "title": "Unauthorized access to the information system of France's Ministry of Finance",
-      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-      "domain": "presse.economie.gouv.fr",
-      "published_at": "2026-12-14T21:12:33Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50897197\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "5c7963af-ca08-4543-a9d4-c21dd57bbbcb",
-      "title": "Tell Congress: No ID Checks for Open Models",
-      "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
-      "domain": "osaidefense.org",
-      "published_at": "2026-12-14T16:32:17Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50892409\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
     }
   ],
-  "last_updated": "2026-12-17T18:44:19.908954827Z",
+  "last_updated": "2026-12-17T22:36:52.771440594Z",
   "total_count": 150
 }
