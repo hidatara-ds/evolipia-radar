@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "id": "918e55a0-b269-476e-a6be-0d085dba9cdd",
+      "title": "Mathocalypse Tracker",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "domain": "defensesindepth.bio",
+      "published_at": "2026-12-18T00:33:39Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50945279\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "7e693d8a-c2fd-4760-b9c3-85b2e19113ca",
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "url": "https://www.pi.website/blog/pi1",
+      "domain": "pi.website",
+      "published_at": "2026-12-18T00:32:18Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50945268\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "810b1651-c836-4368-8269-2e9cf94e462b",
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "url": "https://github.com/FedNazar/KittenRed",
+      "domain": "github.com",
+      "published_at": "2026-12-17T22:46:15Z",
+      "category": "open-source",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50944081\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "open-source",
+        "open-source"
+      ]
+    },
+    {
+      "id": "6f679ac5-0a26-458c-b5eb-3a54da1509e2",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "url": "https://lukstei.com/dsh-plugins/",
+      "domain": "lukstei.com",
+      "published_at": "2026-12-17T22:30:17Z",
+      "category": "agents",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50943885\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "agents",
+        "agents"
+      ]
+    },
+    {
+      "id": "eb5b7ed4-993b-4cd1-8e28-57b69acb8291",
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "domain": "support.google.com",
+      "published_at": "2026-12-17T06:42:36Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50931799\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "6e7d6441-a1b7-40eb-96ca-baabd3b2f7ba",
+      "title": "Pangram Bounty Claimed",
+      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+      "domain": "pangram.com",
+      "published_at": "2026-12-17T22:46:08Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "Pangram Bounty Claimed. Discovered from TrendingAgent.",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
       "id": "559088cb-381b-4f14-b3ab-ac73c419655e",
       "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
       "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
@@ -2035,94 +2121,8 @@
       "tags": [
         "llm"
       ]
-    },
-    {
-      "id": "329c8511-bfa7-4a6c-9b0f-d0927a43952f",
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "domain": "api-docs.deepseek.com",
-      "published_at": "2026-12-14T12:40:17Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50889013\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "1ae3fa80-6d02-4675-a7d5-65726ad08409",
-      "title": "Gemini Agent",
-      "url": "https://gemini.google/overview/agent/",
-      "domain": "gemini.google",
-      "published_at": "2026-12-14T17:12:31Z",
-      "category": "agents",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50893169\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "agents",
-        "agents"
-      ]
-    },
-    {
-      "id": "c8b2fe6a-166f-4f85-8730-c838379df748",
-      "title": "MacBook can feel what you type: read keystrokes from the built-in motion sensor",
-      "url": "https://github.com/ds-kimi/keytremor",
-      "domain": "github.com",
-      "published_at": "2026-12-14T20:43:21Z",
-      "category": "open-source",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50896804\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "open-source",
-        "open-source"
-      ]
-    },
-    {
-      "id": "25c133a5-0efc-42ad-8322-5a947a2b0a78",
-      "title": "No home",
-      "url": "https://ethanmarcotte.com/wrote/no-home/",
-      "domain": "ethanmarcotte.com",
-      "published_at": "2026-12-14T18:15:13Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50894248\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "a2585da6-a896-4887-9fff-9c8170bd9a08",
-      "title": "I cut GTA Online loading times by 70% (2021)",
-      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-      "domain": "nee.lv",
-      "published_at": "2026-12-14T18:00:33Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50893962\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "5e5d89fc-4f51-49ee-9154-da282225e099",
-      "title": "Permission received from Arm to keep running this site",
-      "url": "https://arm.jonpalmisc.com/?date=20261214",
-      "domain": "arm.jonpalmisc.com",
-      "published_at": "2026-12-14T18:28:49Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50894458\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
     }
   ],
-  "last_updated": "2026-12-17T22:36:52.771440594Z",
+  "last_updated": "2026-12-18T01:50:53.713699736Z",
   "total_count": 150
 }
