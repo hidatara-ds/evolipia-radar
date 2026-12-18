@@ -1,6 +1,122 @@
 {
   "items": [
     {
+      "id": "6506b864-b834-4c43-852e-9c1eb6e82bf2",
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn",
+      "domain": "meet.hn",
+      "published_at": "2026-12-18T04:55:30Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50947153\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "7311bbcc-199b-4e90-9985-25529f235bfc",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "domain": "github.com",
+      "published_at": "2026-12-18T05:40:48Z",
+      "category": "open-source",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50947421\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "open-source",
+        "open-source"
+      ]
+    },
+    {
+      "id": "b9f6bfa5-3048-4d1f-a8a3-2e97e4ab936d",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "domain": "github.com",
+      "published_at": "2026-12-18T05:30:04Z",
+      "category": "open-source",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50947359\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "open-source",
+        "open-source"
+      ]
+    },
+    {
+      "id": "bf8a1584-a02f-4c0b-b332-5d6099e29328",
+      "title": "The Hacker News Field Sabotage Manual",
+      "url": "https://ajaychavda.com/blog/hacker-news-field-sabotage-manual",
+      "domain": "ajaychavda.com",
+      "published_at": "2026-12-18T06:51:13Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50947831\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "b5576ee5-ee18-4502-8f15-2d6e69892871",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "domain": "arxiv.org",
+      "published_at": "2026-12-18T02:53:49Z",
+      "category": "research",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50946331\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "research",
+        "research"
+      ]
+    },
+    {
+      "id": "33db6d46-4f61-49d4-b1b5-514ee6dbc7b3",
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "url": "https://www.gr.inc/releases/relic",
+      "domain": "gr.inc",
+      "published_at": "2026-12-18T04:32:10Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50946994\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "9c7e3a5d-d95e-4038-b49a-8060eb2a704b",
+      "title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "url": "https://github.com/tczajka/slow-sort",
+      "domain": "github.com",
+      "published_at": "2026-12-18T02:14:33Z",
+      "category": "open-source",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50946046\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "open-source",
+        "open-source"
+      ]
+    },
+    {
+      "id": "cacb92cc-be57-4e6d-9381-f17dfc31f3fb",
+      "title": "My first hardware project in Shenzhen",
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "domain": "livingmechanisms.com",
+      "published_at": "2026-12-18T03:26:32Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50946561\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
       "id": "918e55a0-b269-476e-a6be-0d085dba9cdd",
       "title": "Mathocalypse Tracker",
       "url": "https://defensesindepth.bio/mathocalypse-tracker/",
@@ -2007,122 +2123,8 @@
       "tags": [
         "llm"
       ]
-    },
-    {
-      "id": "2f46f4bf-698a-4539-b7f8-debda488131d",
-      "title": "Technical Review at Oxide",
-      "url": "https://rfd.shared.oxide.computer/rfd/0801",
-      "domain": "rfd.shared.oxide.computer",
-      "published_at": "2026-12-14T19:25:33Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50895419\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "5547ff13-73c9-469e-9a7e-c3c55c897b61",
-      "title": "Mecari – Japanese pronunciation and pitch accent predictor",
-      "url": "https://google.github.io/mecari/",
-      "domain": "google.github.io",
-      "published_at": "2026-12-12T14:41:20Z",
-      "category": "open-source",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50865952\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "open-source",
-        "open-source"
-      ]
-    },
-    {
-      "id": "05cfaacd-4cac-436a-8733-77d33af09470",
-      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
-      "url": "https://taggart-tech.com/edge/",
-      "domain": "taggart-tech.com",
-      "published_at": "2026-12-15T01:44:10Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50899866\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "a8b5c0ec-9531-4aca-9bb7-069c3fa77cdc",
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "url": "https://twitter.com/paulg/status/2132515722815316160",
-      "domain": "twitter.com",
-      "published_at": "2026-12-14T18:25:33Z",
-      "category": "research",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50894420\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "research",
-        "research"
-      ]
-    },
-    {
-      "id": "c006ab46-7c3e-491d-964b-e4965d1269d2",
-      "title": "Show HN: Polyhedron nets, rearrange and fold in SVG+JS",
-      "url": "https://erdos.dev/polyhedra/#cuboctahedron",
-      "domain": "erdos.dev",
-      "published_at": "2026-12-14T11:12:09Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50888309\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "39ad75f5-07cf-4dcc-bb4b-570d3aae4bbc",
-      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-      "domain": "arstechnica.com",
-      "published_at": "2026-12-14T16:41:25Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https:\u0026#x2F;\u0026#x2F;www.politico.com\u0026#x2F;news\u0026#x2F;2026\u0026#x2F;12\u0026#x2F;09\u0026#x2F;nih-bhattacharya-havana-syndrome-cia-intelligence-01203176\" rel=\"nofollow\"\u003ehttps:\u0026#x2F;\u0026#x2F;www.politico.com\u0026#x...",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "165c1c6c-56e3-4650-b74d-a890b66fff05",
-      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-      "domain": "math.mit.edu",
-      "published_at": "2026-12-15T00:05:28Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "Verification of the Alpöge–Anonymous–Claude Lean Proofs. Discovered from TrendingAgent.",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "af32cebc-241f-4fc7-8bca-fd1c0330ed49",
-      "title": "Skydive",
-      "url": "https://openai.com/index/meet-skydive/",
-      "domain": "openai.com",
-      "published_at": "2026-12-14T19:02:44Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50895017\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
     }
   ],
-  "last_updated": "2026-12-18T01:50:53.713699736Z",
+  "last_updated": "2026-12-18T07:27:10.28065615Z",
   "total_count": 150
 }
