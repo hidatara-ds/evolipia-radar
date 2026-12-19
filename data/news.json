@@ -1,6 +1,107 @@
 {
   "items": [
     {
+      "id": "66845b87-05d1-4732-8f45-b80b216ddafd",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "domain": "modulovalue.com",
+      "published_at": "2026-12-18T23:17:24Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50958822\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "c1f11028-fd50-43c3-ba50-35b54847c1db",
+      "title": "Muse Video 2",
+      "url": "https://dev.meta.ai/models/muse-video",
+      "domain": "dev.meta.ai",
+      "published_at": "2026-12-19T01:23:13Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50960160\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "df0940db-9936-4e4e-ad5e-cd8ec9ac6fd0",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "domain": "weirdware.io",
+      "published_at": "2026-12-19T01:31:44Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50960211\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "bc92776d-6989-4e08-8a66-9ecb76d03609",
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "url": "https://arxiv.org/abs/2612.28930",
+      "domain": "arxiv.org",
+      "published_at": "2026-12-18T22:32:29Z",
+      "category": "research",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50958326\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "research",
+        "research"
+      ]
+    },
+    {
+      "id": "9dfc158e-2e00-4750-b047-35fb5451d6ea",
+      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+      "url": "https://arxiv.org/abs/2612.14168",
+      "domain": "arxiv.org",
+      "published_at": "2026-12-18T23:14:46Z",
+      "category": "research",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50958793\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "research",
+        "research"
+      ]
+    },
+    {
+      "id": "af516504-598b-4c19-b45b-57c3079d9480",
+      "title": "Solution for Noita's eye messages puzzle",
+      "url": "https://github.com/Amon0x/noita-eyes",
+      "domain": "github.com",
+      "published_at": "2026-12-16T13:52:53Z",
+      "category": "open-source",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50919657\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "open-source",
+        "open-source"
+      ]
+    },
+    {
+      "id": "e61a55c1-5a63-4633-be9d-800c898f64f1",
+      "title": "Ultrasonic Investigations in Shopping Centres (2024)",
+      "url": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html",
+      "domain": "windytan.com",
+      "published_at": "2026-12-16T06:12:51Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50915620\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
       "id": "5583c750-46c2-49f9-9ed0-3c550cd275da",
       "title": "Muse Glimmer 30B",
       "url": "https://dev.meta.ai/models/muse-glimmer",
@@ -2024,108 +2125,8 @@
       "tags": [
         "llm"
       ]
-    },
-    {
-      "id": "4a91bde9-fc38-4b1b-a471-21259d5d3567",
-      "title": "Pwned Rewind: Your Data Breach History in Review",
-      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-      "domain": "troyhunt.com",
-      "published_at": "2026-12-16T10:19:51Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50917420\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "3f277def-92c4-4f47-8b5d-dfb78a1c89cb",
-      "title": "The visual culture of eating spaghetti",
-      "url": "https://www.europeana.eu/en/stories/the-visual-culture-of-eating-spaghetti",
-      "domain": "europeana.eu",
-      "published_at": "2026-12-14T14:58:04Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50890854\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "6f85c0d4-875e-4d48-b210-d90547a280d2",
-      "title": "Why is there such glee for AI subsuming humanity?",
-      "url": "https://news.ycombinator.com/item?id=50922488",
-      "domain": "news.ycombinator.com",
-      "published_at": "2026-12-16T17:10:35Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50922488\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "28430e28-eca7-4fb7-a482-f27f81e45d77",
-      "title": "Mapping my living room with a toy drone",
-      "url": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
-      "domain": "marlinski.org",
-      "published_at": "2026-12-13T10:48:16Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "Mapping my living room with a toy drone. Discovered from TrendingAgent.",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "90a3c8c0-50da-4754-b21b-72b70f67e04e",
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "domain": "youtube.com",
-      "published_at": "2026-12-16T00:26:59Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50912948\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "540f69b2-06b3-4a17-8f03-7d044ea2d73c",
-      "title": "I don't want to brag but I solved cell phones in the classroom",
-      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-      "domain": "jaywamsted.substack.com",
-      "published_at": "2026-12-16T04:54:00Z",
-      "category": "infra",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50915069\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "infra",
-        "infra"
-      ]
-    },
-    {
-      "id": "75ac0049-2fb1-4ec7-965a-a2f1e3681ec9",
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "domain": "github.com",
-      "published_at": "2026-12-15T16:03:32Z",
-      "category": "open-source",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50906571\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "open-source",
-        "open-source"
-      ]
     }
   ],
-  "last_updated": "2026-12-18T22:56:00.09305724Z",
+  "last_updated": "2026-12-19T01:46:49.419398521Z",
   "total_count": 150
 }
