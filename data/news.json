@@ -1,6 +1,119 @@
 {
   "items": [
     {
+      "id": "c10fd49e-1d5f-4626-9388-91b8dc3af0aa",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "domain": "daniellitt.com",
+      "published_at": "2026-12-20T02:16:33Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50972693\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "af32cbe4-d8f5-4bc8-bf7b-90dbc62d98d8",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "domain": "alphaxiv.org",
+      "published_at": "2026-12-20T00:59:15Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50972208\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "76d4d971-cddb-4c93-948e-31f0e180c69e",
+      "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+      "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+      "domain": "discovermagazine.com",
+      "published_at": "2026-12-18T22:15:24Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50958100\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "c7b1aff4-048a-4bf8-a47f-475f87b8ff70",
+      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "domain": "github.com",
+      "published_at": "2026-12-20T01:22:26Z",
+      "category": "open-source",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50972351\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "open-source",
+        "open-source"
+      ]
+    },
+    {
+      "id": "a606c65d-2334-4f4f-ace7-2d4dc9c12a4c",
+      "title": "The Core Math Behind Transformers Was Invented in Soviet Georgia",
+      "url": "https://valeman.medium.com/the-core-math-behind-transformers-was-not-invented-at-google-it-was-published-53-years-earlier-in-a07b44f37e01",
+      "domain": "valeman.medium.com",
+      "published_at": "2026-12-15T18:34:52Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50908800\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "169a56ab-97d2-46d7-98f6-4e2e7aa64be7",
+      "title": "I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp",
+      "url": "https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/",
+      "domain": "orazioscicolone.it",
+      "published_at": "2026-12-17T08:42:05Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50932803\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "3b5f9ec6-b9bd-4958-bb40-0a91cb9d3c26",
+      "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
+      "url": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
+      "domain": "pointersgonewild.com",
+      "published_at": "2026-12-16T17:46:31Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50923027\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "f7e9df9a-cd2e-4271-9958-c24fb0d3eb7d",
+      "title": "Linux in the Land of LLMs [video]",
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "domain": "youtube.com",
+      "published_at": "2026-12-19T16:08:32Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "Linux in the Land of LLMs [video]. Discovered from TrendingAgent.",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
       "id": "7d9b535c-bb05-4b5c-92f8-d9178a8ed4f2",
       "title": "Don't Pay Claude API Rates",
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
@@ -2018,121 +2131,8 @@
       "tags": [
         "llm"
       ]
-    },
-    {
-      "id": "78de4449-0eb9-4b18-b94c-02090ed771fb",
-      "title": "USB Lidar",
-      "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-      "domain": "github.com",
-      "published_at": "2026-12-17T15:17:25Z",
-      "category": "open-source",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50937027\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "open-source",
-        "open-source"
-      ]
-    },
-    {
-      "id": "3ad326a2-cc77-457d-af63-f07de818ab12",
-      "title": "The Shrinking Half-Life of an Inference Advantage",
-      "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
-      "domain": "edwingao.com",
-      "published_at": "2026-12-17T17:02:18Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50938821\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "0ab5efc0-a72a-4a60-9187-39543c9a5e73",
-      "title": "A newly discovered material superconducts at a record-breaking 0°C",
-      "url": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
-      "domain": "economist.com",
-      "published_at": "2026-12-17T17:45:38Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50939470\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "79538da8-0627-4f08-a6b7-21432f88d464",
-      "title": "Evolving a Coding Font for Astigmatism",
-      "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
-      "domain": "healeycodes.com",
-      "published_at": "2026-12-16T21:03:11Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50926093\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "bc5837bc-5c6c-402b-87b9-a29b6d4b4145",
-      "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
-      "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
-      "domain": "michaelgeist.ca",
-      "published_at": "2026-12-17T14:45:10Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50936494\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "2fb29a62-686b-4942-8351-e213feadac29",
-      "title": "Mistral 5 Flash and Nano",
-      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "domain": "huggingnews.com",
-      "published_at": "2026-12-17T16:05:10Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "Mistral 5 Flash and Nano. Discovered from TrendingAgent.",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "2ca973ed-83db-45c2-a20a-0cb7392e9bbe",
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "domain": "news.ycombinator.com",
-      "published_at": "2026-12-17T09:18:12Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50933107\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "fd43c844-fbd4-462b-bdc7-2108677f3221",
-      "title": "2027 is prime year",
-      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
-      "domain": "community.wolfram.com",
-      "published_at": "2026-12-13T15:43:51Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50877720\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
     }
   ],
-  "last_updated": "2026-12-19T23:37:43.237357238Z",
+  "last_updated": "2026-12-20T02:40:16.123023489Z",
   "total_count": 150
 }
