@@ -1,6 +1,105 @@
 {
   "items": [
     {
+      "id": "03acceb1-3de2-4661-a86d-e072dd2143f8",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "domain": "calif.io",
+      "published_at": "2026-12-24T21:42:31Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51043148\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "ce499365-788f-4f5b-a57c-f8dc3f81663f",
+      "title": "Ombrine – a web browser written from scratch in Go",
+      "url": "https://github.com/ombrine/ombrine",
+      "domain": "github.com",
+      "published_at": "2026-12-24T22:37:23Z",
+      "category": "open-source",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51043687\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "open-source",
+        "open-source"
+      ]
+    },
+    {
+      "id": "2adbfb43-bf8f-4d17-8f68-46c5cdde55c9",
+      "title": "I spent three months investigating Pangram's false positives",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "domain": "xda-developers.com",
+      "published_at": "2026-12-23T14:39:11Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51023662\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "de9f55b8-a3d6-4963-89c2-a4b9cbc441a1",
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "domain": "rewirenewsgroup.com",
+      "published_at": "2026-12-24T21:58:46Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51043296\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "bb511fd8-da4d-4c05-8a10-3c38b220ab4b",
+      "title": "The App Store and the end of software scarcity",
+      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+      "domain": "manton.org",
+      "published_at": "2026-12-24T17:56:56Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51040683\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "44893aba-e087-4ce6-a856-1417afbb54e0",
+      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "url": "https://wikimile.com/",
+      "domain": "wikimile.com",
+      "published_at": "2026-12-24T07:51:17Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51034656\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "8bc42743-dd20-4200-b72b-cb4f931dc838",
+      "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
+      "url": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
+      "domain": "yagiz.co",
+      "published_at": "2026-12-23T15:29:43Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51024401\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
       "id": "29557656-b581-4716-a1e8-e2aa471ba6be",
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
@@ -2032,106 +2131,8 @@
       "tags": [
         "llm"
       ]
-    },
-    {
-      "id": "683dbb19-2b3a-4284-b4e7-9295415eb474",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "domain": "mistral.ai",
-      "published_at": "2026-12-22T15:58:09Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51008586\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "075ef722-17cd-43dd-92d3-c058876be5e9",
-      "title": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
-      "url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
-      "domain": "japannews.yomiuri.co.jp",
-      "published_at": "2026-12-22T18:13:00Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51010736\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "9c4e107f-4b3c-4361-ae54-44f3f93eaa0f",
-      "title": "Ask HN: Are you going to stop using Claude at work?",
-      "url": "https://news.ycombinator.com/item?id=51010756",
-      "domain": "news.ycombinator.com",
-      "published_at": "2026-12-22T18:13:58Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51010756\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "4e09101b-fad9-482e-b88d-3a9c81b218d7",
-      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-      "domain": "garygitton.com",
-      "published_at": "2026-12-22T17:56:45Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51010508\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "5b2868d4-ec83-4d3d-b379-24af37653905",
-      "title": "Endometriosis: A cancer-like phenomenon",
-      "url": "https://www.intechopen.com/chapters/1241764",
-      "domain": "intechopen.com",
-      "published_at": "2026-12-22T14:08:25Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51006911\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "e8279268-c81d-42b8-b80f-956b13edec1e",
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "url": "https://developer.bosch-homecomfortgroup.com/",
-      "domain": "developer.bosch-homecomfortgroup.com",
-      "published_at": "2026-12-22T11:36:06Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51005157\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "db7b551d-4fef-443d-9d62-38e37b2a8fcc",
-      "title": "Claude Opus 5.6 requires data retention by default",
-      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "domain": "claude.com",
-      "published_at": "2026-12-22T17:21:32Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51009951\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
     }
   ],
-  "last_updated": "2026-12-24T21:43:10.565864771Z",
+  "last_updated": "2026-12-25T01:57:52.749975407Z",
   "total_count": 150
 }
