@@ -1,6 +1,104 @@
 {
   "items": [
     {
+      "id": "02082f0c-6301-4721-a22f-e0e951517410",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "domain": "twitter.com",
+      "published_at": "2026-12-25T05:34:38Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51046440\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "391fbcc3-113c-4fd9-ae34-89395c64bba3",
+      "title": "What's New in Ruby 4.1",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "domain": "nithinbekal.com",
+      "published_at": "2026-12-25T02:58:54Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51045612\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "be912f3f-1cbc-4ed4-a3cb-9637be9eaccd",
+      "title": "Zerotier Data Security Incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "domain": "status.zerotier.com",
+      "published_at": "2026-12-25T02:49:27Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51045551\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "2478dfc1-e860-4438-900d-6ff1198c2255",
+      "title": "CollectWise (YC F24) Is Hiring",
+      "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+      "domain": "ycombinator.com",
+      "published_at": "2026-12-25T07:01:20Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51046929\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "f4f1fa19-2545-4745-b66b-f7178e1cc134",
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "url": "https://regolith-desktop.com/",
+      "domain": "regolith-desktop.com",
+      "published_at": "2026-12-25T06:44:12Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51046821\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "11b9ff8d-ca8a-4499-8c67-f4151fee8485",
+      "title": "Anacron was backdoored, what now",
+      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "domain": "codon.org.uk",
+      "published_at": "2026-12-25T03:05:17Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51045657\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "040a981f-5ccb-4b27-a7cc-56133f62d762",
+      "title": "Evenlab, a new color space",
+      "url": "https://meetevenlab.vercel.app/",
+      "domain": "meetevenlab.vercel.app",
+      "published_at": "2026-12-25T05:54:30Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51046539\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
       "id": "03acceb1-3de2-4661-a86d-e072dd2143f8",
       "title": "A full 0-click AirDrop chain from a TLS bug",
       "url": "https://calif.io/research/airdrop",
@@ -2030,109 +2128,8 @@
       "tags": [
         "llm"
       ]
-    },
-    {
-      "id": "87b20209-cc7e-4e10-b8fe-354e0748d03d",
-      "title": "Blood – Programming Language",
-      "url": "https://github.com/anomalyco/blood",
-      "domain": "github.com",
-      "published_at": "2026-12-22T20:37:35Z",
-      "category": "open-source",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51013015\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "open-source",
-        "open-source"
-      ]
-    },
-    {
-      "id": "57ac2260-cd39-4bc7-9319-60f8a4984f83",
-      "title": "Forgejo source repository compromised by disgruntled contributor",
-      "url": "https://social.anoxinon.de/@Codeberg/117831508891479730",
-      "domain": "social.anoxinon.de",
-      "published_at": "2026-12-22T22:36:08Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51015022\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "83462452-8399-400f-b412-f627904edfd4",
-      "title": "Insectothopter, a tiny robot from the 70s by the CIA",
-      "url": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
-      "domain": "cia.gov",
-      "published_at": "2026-12-22T23:19:13Z",
-      "category": "robotics",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51015578\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "robotics",
-        "robotics"
-      ]
-    },
-    {
-      "id": "f82bf5de-9591-4c56-94f2-a3c5123c54a0",
-      "title": "Bike Around NYC",
-      "url": "https://bikenyc.netlify.app/",
-      "domain": "bikenyc.netlify.app",
-      "published_at": "2026-12-22T01:48:30Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51000559\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "397c5ea0-1638-42c6-9c54-2d9e30e4dc57",
-      "title": "BOOX Picco",
-      "url": "https://shop.boox.com/products/picco",
-      "domain": "shop.boox.com",
-      "published_at": "2026-12-22T21:37:04Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51014069\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "ecd75712-8834-49b9-9162-f8f5160c2405",
-      "title": "Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno",
-      "url": "https://github.com/Prestical/BreadPilot",
-      "domain": "github.com",
-      "published_at": "2026-12-21T19:21:41Z",
-      "category": "open-source",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50995450\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "open-source",
-        "open-source"
-      ]
-    },
-    {
-      "id": "92a69c9d-0b3c-4191-aae3-cb30a89bcd4e",
-      "title": "Can an indoor antenna hear shooting stars?",
-      "url": "https://eirvane.com/meteores/en/",
-      "domain": "eirvane.com",
-      "published_at": "2026-12-22T03:17:04Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https:\u0026#x2F;\u0026#x2F;www.rtl-sdr.com\u0026#x2F;detecting-the-geminids-meteor-shower-with-an-indoor-dipole-rtl-sdr-and-the-graves-radar\u0026#x2F;\" rel=\"nofollow\"\u003ehttps:\u0026#x2F;\u0026#x2F;www.rtl-sdr.com\u0026#x2F;...",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
     }
   ],
-  "last_updated": "2026-12-25T01:57:52.749975407Z",
+  "last_updated": "2026-12-25T08:29:35.271808344Z",
   "total_count": 150
 }
