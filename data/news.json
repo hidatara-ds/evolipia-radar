@@ -1,6 +1,148 @@
 {
   "items": [
     {
+      "id": "5128193e-8262-4836-8272-9e72269e535c",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "domain": "github.com",
+      "published_at": "2026-12-26T10:26:18Z",
+      "category": "open-source",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51059526\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "open-source",
+        "open-source"
+      ]
+    },
+    {
+      "id": "65f17fca-6e05-4387-acd5-ff19bfe85d58",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "url": "https://namios.dev/#",
+      "domain": "namios.dev",
+      "published_at": "2026-12-26T13:08:10Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51060641\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "ae9c9169-fbbd-4ce9-a1c6-0d33c390d6f3",
+      "title": "Happy Eyeballs v3 in Firefox",
+      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "domain": "datatracker.ietf.org",
+      "published_at": "2026-12-26T06:49:32Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51058181\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "a5c97769-e240-42c8-b91e-520b653f39f1",
+      "title": "Glibc cbrt is not monotonic",
+      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "domain": "nick-black.com",
+      "published_at": "2026-12-26T08:55:13Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51058956\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "83ecf32c-0383-4d8c-bcc1-7e07004511cc",
+      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+      "url": "https://9mothers.com/careers",
+      "domain": "9mothers.com",
+      "published_at": "2026-12-26T12:00:09Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51060154\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "b55d37be-e5da-47bf-82b2-46ed917b3b03",
+      "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+      "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+      "domain": "us.forums.blizzard.com",
+      "published_at": "2026-12-26T13:43:39Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51060935\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "1e4083af-c903-4605-a61b-5a60bac61f40",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "domain": "science.org",
+      "published_at": "2026-12-26T06:21:09Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51058031\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "29b4848b-51cd-4783-9a87-03dd182d8679",
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "domain": "cnn.com",
+      "published_at": "2026-12-26T11:10:31Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51059804\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "d5522865-25ea-4938-b317-9d94dfbc0784",
+      "title": "Bookworm is a 3D PDF reader",
+      "url": "https://github.com/resarytrew/bookworm",
+      "domain": "github.com",
+      "published_at": "2026-12-26T06:32:15Z",
+      "category": "open-source",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51058093\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "open-source",
+        "open-source"
+      ]
+    },
+    {
+      "id": "a47e2a2c-6c19-4231-980f-c88ca094700c",
+      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+      "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+      "domain": "hardenedvault.com",
+      "published_at": "2026-12-26T07:02:46Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51058253\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
       "id": "c65d0916-1ac6-41a4-b93e-e792d8948e71",
       "title": "Thin NbP wires outperform copper in computer chips",
       "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
@@ -1987,150 +2129,8 @@
         "infra",
         "infra"
       ]
-    },
-    {
-      "id": "887ddebb-d643-45bf-9387-65d5d8064ab2",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "domain": "github.com",
-      "published_at": "2026-12-23T13:43:24Z",
-      "category": "open-source",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51022963\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "open-source",
-        "open-source"
-      ]
-    },
-    {
-      "id": "be897f38-728a-457a-9f42-c08382f39311",
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "domain": "notebookcheck.net",
-      "published_at": "2026-12-23T13:19:20Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51022703\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "eb563098-03b9-4dd8-823b-397808ac7ce4",
-      "title": "Undocumented Hacker News Features",
-      "url": "https://github.com/minimaxir/hacker-news-undocumented",
-      "domain": "github.com",
-      "published_at": "2026-12-23T13:18:34Z",
-      "category": "open-source",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51022690\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "open-source",
-        "open-source"
-      ]
-    },
-    {
-      "id": "2c3f670f-3464-49eb-8720-81803bb03c42",
-      "title": "Inference Engineering for Decision Models",
-      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-      "domain": "baseten.co",
-      "published_at": "2026-12-23T17:15:15Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51025904\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "fb0af6cc-4c04-47c6-a202-7c887862bc83",
-      "title": "The UK Web Archive: continuing our work behind the scenes",
-      "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-      "domain": "bl.uk",
-      "published_at": "2026-12-23T12:33:51Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51022194\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "5b8d6a9d-0ddb-46b6-808f-087886b5e481",
-      "title": "OSS Scanner: Early results and updates",
-      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-      "domain": "anthropic.com",
-      "published_at": "2026-12-23T16:41:44Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51025439\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "111cacf7-9657-48ef-8234-9f1cc1a67e1b",
-      "title": "Companies Race to Make Their Cochlear Implants Invisible",
-      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-      "domain": "spectrum.ieee.org",
-      "published_at": "2026-12-23T12:36:47Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51022222\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "5716aa71-7573-4869-9830-887ceb9e8fd7",
-      "title": "C Appreciation: Curl",
-      "url": "https://aartaka.me/curl.html",
-      "domain": "aartaka.me",
-      "published_at": "2026-12-22T03:05:33Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51001215\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "ad7ba0c2-3580-43a3-b3b2-86b04db2c3a0",
-      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-      "url": "https://yle.fi/a/74-20263893",
-      "domain": "yle.fi",
-      "published_at": "2026-12-23T14:00:19Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51023153\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "817686e1-c75a-4d4d-8afb-5d2c08761f2e",
-      "title": "The vet who bought a field near Mantua and turned it into a haven for waterbirds",
-      "url": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
-      "domain": "repubblica.it",
-      "published_at": "2026-12-22T08:37:11Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51003493\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
     }
   ],
-  "last_updated": "2026-12-26T06:51:04.790168388Z",
+  "last_updated": "2026-12-26T13:51:39.68276176Z",
   "total_count": 150
 }
