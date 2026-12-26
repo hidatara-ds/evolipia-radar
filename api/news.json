@@ -1,6 +1,77 @@
 {
   "items": [
     {
+      "id": "c65d0916-1ac6-41a4-b93e-e792d8948e71",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "domain": "asminternational.org",
+      "published_at": "2026-12-26T00:39:14Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51055742\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "aa9e3f3f-4b6f-4d78-9256-5af3aca1781a",
+      "title": "FTLC is a _fast_ C and C++ compiler",
+      "url": "https://github.com/rysana-os/ftlc",
+      "domain": "github.com",
+      "published_at": "2026-12-26T02:35:56Z",
+      "category": "open-source",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51056627\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "open-source",
+        "open-source"
+      ]
+    },
+    {
+      "id": "77090d22-9d9a-463a-b828-10ddeb62d830",
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "domain": "eevblog.com",
+      "published_at": "2026-12-26T01:53:14Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51056331\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "d38ffc0a-9a4b-4f03-8e35-f1ca8a535942",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "domain": "lesswrong.com",
+      "published_at": "2026-12-25T23:17:07Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51054983\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "599b968b-1897-495b-84bb-8f1c87e8b68a",
+      "title": "Goodbye, Indie Hacking",
+      "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+      "domain": "coryzue.com",
+      "published_at": "2026-12-26T04:40:48Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51057482\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
       "id": "0c9bec23-13ef-4acd-a543-dca297726abb",
       "title": "150 Years of the Telephone",
       "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
@@ -2058,78 +2129,8 @@
       "tags": [
         "llm"
       ]
-    },
-    {
-      "id": "a57a89bb-8a05-4439-af9c-8fe06d3999e0",
-      "title": "Calgary Compression Challenge",
-      "url": "https://mattmahoney.net/dc/calgary.html",
-      "domain": "mattmahoney.net",
-      "published_at": "2026-12-23T14:32:22Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51023585\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "c786f8de-2c38-4f54-be1d-7c856c3d5f9d",
-      "title": "Finding Shakespeare in a Haystack",
-      "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
-      "domain": "resobscura.substack.com",
-      "published_at": "2026-12-16T14:11:47Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=50919927\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "bbbca2c1-84f7-4416-aa55-f43e5f6f4995",
-      "title": "Rust Tokio Mutex vs. Std Mutex",
-      "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
-      "domain": "pdiffley.dev",
-      "published_at": "2026-12-22T05:37:13Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51002242\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "49111cd4-94d5-43e7-addb-39fac849d30f",
-      "title": "Learn You Galois Fields for Great Good",
-      "url": "https://xorvoid.com/galois_fields_for_great_good_00.html",
-      "domain": "xorvoid.com",
-      "published_at": "2026-12-22T05:10:47Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51002059\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "cedeb5b0-61aa-489e-843d-0d2a98332726",
-      "title": "Ask HN: What is your experience with DeepSeek harness?",
-      "url": "https://news.ycombinator.com/item?id=51021542",
-      "domain": "news.ycombinator.com",
-      "published_at": "2026-12-23T11:29:39Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51021542\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
     }
   ],
-  "last_updated": "2026-12-26T00:51:17.397291792Z",
+  "last_updated": "2026-12-26T06:51:04.790168388Z",
   "total_count": 150
 }
