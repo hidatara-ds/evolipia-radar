@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "9b77fa4e-5ed5-41dd-8bac-f4b50e6cca02",
+      "title": "The Art of the Holzhausen",
+      "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+      "domain": "slate.com",
+      "published_at": "2026-12-26T23:19:56Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51068052\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "868f4747-97c8-4007-9b35-41b9fb77c1e0",
+      "title": "Rethinking the Linux desktop as a terminal multiplexer",
+      "url": "https://ratspace.io/",
+      "domain": "ratspace.io",
+      "published_at": "2026-12-25T08:42:21Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51047491\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "ae0c5d4e-0c0f-49c9-902e-116330b6d134",
+      "title": "US bill would require identity checks to download certain AI models",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "domain": "biometricupdate.com",
+      "published_at": "2026-12-26T23:38:35Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51068225\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "0a00852d-9f21-4d23-8854-95ffe299ff9f",
+      "title": "State of Obsidian 2026",
+      "url": "https://obsidian.md/2026/",
+      "domain": "obsidian.md",
+      "published_at": "2026-12-26T21:54:54Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51067212\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
       "id": "8a3945ea-e00c-472d-be30-c0f3ca70a876",
       "title": "UK Pirate Radio – Archive of British pirate radio stations",
       "url": "https://ukpirateradio.co.uk/",
@@ -2068,65 +2124,8 @@
       "tags": [
         "llm"
       ]
-    },
-    {
-      "id": "8961b4ee-714a-4285-9093-276e0edbd7ff",
-      "title": "Derek Lowe: A Clinical Trial Nightmare",
-      "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
-      "domain": "science.org",
-      "published_at": "2026-12-24T07:18:00Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51034426\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "e051759b-4a96-4bbe-80f3-fe29e89b14f3",
-      "title": "Coloring Call Stacks",
-      "url": "https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html",
-      "domain": "kammerdienerb.github.io",
-      "published_at": "2026-12-22T14:57:21Z",
-      "category": "open-source",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51007596\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "open-source",
-        "open-source"
-      ]
-    },
-    {
-      "id": "651745f4-0c75-40a9-bd32-256f2c171299",
-      "title": "Samsung moves SmartThings API access behind paywall",
-      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-      "domain": "community.smartthings.com",
-      "published_at": "2026-12-24T08:12:25Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51034783\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "a73ff418-fa14-4d7b-a9b8-bd1ad4824838",
-      "title": "Did OpenAI just ban Codex from composing music through code?",
-      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-      "domain": "reddit.com",
-      "published_at": "2026-12-24T05:23:39Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "Did OpenAI just ban Codex from composing music through code?. Discovered from TrendingAgent.",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
     }
   ],
-  "last_updated": "2026-12-26T22:31:00.600532493Z",
+  "last_updated": "2026-12-27T02:04:12.253302559Z",
   "total_count": 150
 }
