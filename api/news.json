@@ -1,6 +1,121 @@
 {
   "items": [
     {
+      "id": "d507e6f5-3918-49f8-9f56-7273e29a6097",
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "domain": "nytimes.com",
+      "published_at": "2027-01-02T02:42:33Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51155532\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "c7f2ee46-b7a0-46a4-a5ed-760384ad709e",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "domain": "gist.github.com",
+      "published_at": "2027-01-02T05:49:21Z",
+      "category": "open-source",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51156787\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "research",
+        "open-source",
+        "open-source"
+      ]
+    },
+    {
+      "id": "3534d882-4c29-4d14-86b4-5bbbe8c6b952",
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "url": "https://ghost.hack.build",
+      "domain": "ghost.hack.build",
+      "published_at": "2027-01-02T04:13:42Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51156201\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "3e28435e-5344-4573-a836-06994139d8fc",
+      "title": "3D printing: How we print our own server parts",
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "domain": "hetzner.com",
+      "published_at": "2026-12-30T18:55:50Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51122560\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "bdb156af-a2d1-4a40-b818-cc0ea3474c55",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "url": "https://font.subf.dev/?v=8",
+      "domain": "font.subf.dev",
+      "published_at": "2027-01-02T08:15:53Z",
+      "category": "open-source",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51157653\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "open-source",
+        "open-source"
+      ]
+    },
+    {
+      "id": "386da49a-0c0e-432f-bc87-b0f814676373",
+      "title": "How many hours does it take to make a friend?",
+      "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+      "domain": "journals.sagepub.com",
+      "published_at": "2026-12-31T09:24:37Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51130398\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "d52aac70-c751-49f9-acf7-16d04b165cda",
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "domain": "csb.gov",
+      "published_at": "2027-01-02T04:43:15Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51156396\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "c0565074-ebbc-47a4-ae20-aebef3bbba06",
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "domain": "spacexsi.com",
+      "published_at": "2027-01-01T21:44:14Z",
+      "category": "llm",
+      "score": 0.88,
+      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51152617\"\u003eComments\u003c/a\u003e",
+      "why_it_matters": "High impact artificial intelligence signal and community insight.",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
       "id": "1a6f0671-0bf5-4159-b862-1fa9e3347fd5",
       "title": "2026 in LLMs: The year of tools in a loop",
       "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
@@ -2012,120 +2127,8 @@
       "tags": [
         "llm"
       ]
-    },
-    {
-      "id": "16610e28-0aec-4c8a-a5a3-d25f51c6a88a",
-      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
-      "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
-      "domain": "media.ccc.de",
-      "published_at": "2026-12-28T22:04:32Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51095175\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "b4371a66-fbc8-434a-96fa-0b64b2982085",
-      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
-      "url": "https://massr.net/maths/two-synthetic-rh/",
-      "domain": "massr.net",
-      "published_at": "2026-12-30T19:38:51Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51123175\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "0870c0c8-1c76-43ae-af5c-47287b82b54c",
-      "title": "My Dinner with Rasputin (1924)",
-      "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
-      "domain": "longreads.com",
-      "published_at": "2026-12-30T19:16:23Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51122861\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "917e54a9-72a2-45d7-99d5-2c34f0a585c5",
-      "title": "Past Imperfect: The art of telling the full story",
-      "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
-      "domain": "yalereview.org",
-      "published_at": "2026-12-30T19:22:42Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51122943\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "43fa0cfe-e0a7-4a8f-857a-8cb3f22739e8",
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "domain": "strict.ai",
-      "published_at": "2026-12-30T19:16:35Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51122864\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "bcf3ae92-e50c-403b-8901-c940584ac74b",
-      "title": "Why Copenhagen is the coolest place to knit",
-      "url": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
-      "domain": "ft.com",
-      "published_at": "2026-12-29T12:12:20Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51102497\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "ccd510e2-63df-49d5-b62b-dd77017ce0d8",
-      "title": "A Forge for Fossil Repositories",
-      "url": "https://zeitforge.app/r/dmestas/quarry",
-      "domain": "zeitforge.app",
-      "published_at": "2026-12-30T22:50:20Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51125759\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
-    },
-    {
-      "id": "770d6f16-aa68-4b06-ae5a-0d197389769f",
-      "title": "Why you can't have more than 2,322,868 similarly‐named files in a Windows dir",
-      "url": "https://dreamstation.systems/personal/win83names.html",
-      "domain": "dreamstation.systems",
-      "published_at": "2026-12-29T01:24:31Z",
-      "category": "llm",
-      "score": 0.88,
-      "tldr": "\u003ca href=\"https://news.ycombinator.com/item?id=51097477\"\u003eComments\u003c/a\u003e",
-      "why_it_matters": "High impact artificial intelligence signal and community insight.",
-      "tags": [
-        "llm"
-      ]
     }
   ],
-  "last_updated": "2027-01-02T02:58:35.420582311Z",
+  "last_updated": "2027-01-02T09:52:32.421205603Z",
   "total_count": 150
 }
